@@ -1,0 +1,21 @@
+{
+  "name": "faulty",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "bun build --compile index.ts --outfile faulty",
+    "install": "install -m 755 faulty ~/.local/bin/",
+    "format": "tsc --noEmit && prettier --write '**/*.ts'"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "prettier": "^3.4.2"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.19.1"
+  }
+}
