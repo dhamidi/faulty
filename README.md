@@ -8,13 +8,23 @@ When the `--latency` option is passed, the server adds latency to every response
 
 ```
 # add 5s of latency to every response
---latency 5 
+--latency 5
 
-# add 1-10s of latency, randomly chosen 
+# add 1-10s of latency, randomly chosen
 --latency 1-10
 ```
 
 ## Adding the MCP server
+
+Build the binary:
+
+```bash
+bun install
+bun run build
+bun run install
+```
+
+Add the server:
 
 ```json
 "faulty": {
